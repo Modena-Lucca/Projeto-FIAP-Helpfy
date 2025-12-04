@@ -1,0 +1,86 @@
+body {
+    background: #484848;
+    font-family: Poppins, sans-serif;
+}
+
+.topo {
+    background: #49afaa;
+    padding: 15px 0;
+    color: white;
+    max-height: 120px
+}
+
+.logo img {
+    max-height: 120px;
+    width: auto;
+    
+}
+
+.perfil {
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    border: 2px solid #45494f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 8px;
+}
+
+.perfil:hover {
+    filter: brightness(0.0);
+    transition: 0.2s ease;
+}
+
+
+.perfil i{
+    color: #45494f;
+}
+
+.linha {
+    width: 100%;
+    height: 1px;
+    background: white;
+    margin: 5px 0 10px 0;
+}
+
+.saldo {
+    background: #484848;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.item {
+    background: #484848;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.entrada {
+    color: #00ff55;
+}
+
+.saida {
+    color: #ff4d4d;
+}
+
+.opçoes{
+    background: #49afaa;
+    padding: 15px;
+    text-align: center;
+    font-size: 28px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.opçoes span:hover {
+    filter: brightness(0.0);
+    transition: 0.2s ease;
+}
